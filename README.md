@@ -103,3 +103,5 @@ npm run preview
 - **Vite 7** + **vite-plugin-singlefile**
 - **Tailwind CSS v4**
 - **Web Audio API** & **HTML5 Canvas 2D**
+
+Trabajo realizado por Marcos Carmona Cáceres
