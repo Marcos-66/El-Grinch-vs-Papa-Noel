@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    background-color: #05070e;
+    font-family: 'Press Start 2P', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    overscroll-behavior: none;
+  }
+}
+
+.pixel-canvas {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.crt-scanlines {
+  background:
+    linear-gradient(
+      rgba(18, 16, 16, 0) 50%,
+      rgba(0, 0, 0, 0.22) 50%
+    ),
+    radial-gradient(
+      circle at center,
+      transparent 65%,
+      rgba(0, 0, 0, 0.34) 100%
+    );
+  background-size: 100% 3px, 100% 100%;
+}
+
+.snes-btn {
+  box-shadow:
+    inset -2px -2px 0px rgba(0, 0, 0, 0.45),
+    inset 2px 2px 0px rgba(255, 255, 255, 0.28),
+    0 2px 0 rgba(0, 0, 0, 0.7);
+  transition: transform 60ms ease;
+}
+
+.snes-btn:active {
+  transform: translateY(1px);
+  box-shadow: inset 2px 2px 0px rgba(0, 0, 0, 0.5);
+}
